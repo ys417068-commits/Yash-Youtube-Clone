@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlayTube - Watch Videos</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand-area">
+    <button id="menuBtn" class="icon-btn"><i class="fa-solid fa-bars"></i></button>
+    <a class="logo" href="#" onclick="showHome()">
+      <i class="fa-brands fa-youtube"></i> PlayTube
+    </a>
+  </div>
+
+  <div class="search-area">
+    <input id="searchInput" type="search"
+      placeholder="Search videos...">
+    <button id="searchBtn"><i class="fa-solid fa-search"></i></button>
+  </div>
+
+  <div class="header-actions">
+    <button class="icon-btn" id="themeBtn" title="Dark mode">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+  </div>
+</header>
+
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <button onclick="showHome()"><i class="fa-solid fa-house"></i> Home</button>
+    <button onclick="showShorts()"><i class="fa-solid fa-bolt"></i> Shorts</button>
+    <button onclick="showSubscriptions()"><i class="fa-solid fa-tv"></i> Subscriptions</button>
+    <hr>
+    <button onclick="showHistory()"><i class="fa-solid fa-clock-rotate-left"></i> History</button>
+    <button onclick="showWatchLater()"><i class="fa-regular fa-clock"></i> Watch Later</button>
+    <button onclick="showLiked()"><i class="fa-solid fa-thumbs-up"></i> Liked Videos</button>
+  </aside>
+
+  <main class="main">
+    <nav id="categories" class="categories">
+      <button class="category active" data-query="popular videos">All</button>
+      <button class="category" data-query="music videos">Music</button>
+      <button class="category" data-query="gaming videos">Gaming</button>
+      <button class="category" data-query="web development tutorials">Coding</button>
+      <button class="category" data-query="live events">Live</button>
+      <button class="category" data-query="latest technology news">News</button>
+      <button class="category" data-query="podcast">Podcasts</button>
+      <button class="category" data-query="travel vlog">Travel</button>
+    </nav>
+
+    <div id="content">
+      <div class="loading">Loading PlayTube...</div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
